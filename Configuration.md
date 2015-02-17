@@ -11,7 +11,7 @@ The configuration object supports the following configuration options:
 
 | Name  | Method | Description |
 | :------------ | :------------ | :------------ |
-| AddMap | AddMap<T>(PocoSqlMapping<T> mapping) | Adds class mapping definition class |
+| AddMap | AddMap<T>(PocoSqlMapping<T> mapping) | Adds class mapping definition class. [Read more about Mapping](https://github.com/developer82/Poco.Sql/wiki/Object-Mapping) |
 | DisableCache | DisableCache() | Query caching is enabled by default to cache generated queries of objects to make query generation faster. This method disables the use of cahching queries. |
 | InjectValuesInQueies | InjectValuesInQueies() | By default, generated queries are parameterized. Enabling this option will inject the values from the POCO object directly to the query. |
 | PluralizeTableNames | PluralizeTableNames() | This option will pluralize table names in the query. Example `user` will become `users`. |
