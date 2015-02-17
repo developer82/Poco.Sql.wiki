@@ -1,8 +1,6 @@
-# Configuration
-
 Poco.Sql allows you to configure it's behavior, which affects the way it creates queries, handle caching and map objects.
 
-To configure Poco.Sql you use the static `Initialize' method inside the `Configuration` class of Poco.Sql library.
+To configure Poco.Sql you use the static `Initialize` method inside the `Configuration` class of Poco.Sql library.
 
     Configuration.Initialize(config =>
     {
@@ -19,4 +17,19 @@ The configuration object supports the following configuration options:
 | PluralizeTableNames | PluralizeTableNames() | This option will pluralize table names in the query. Example `user` will become `users`. |
 | SelectFullGraph | SelectFullGraph() | This will direct the query builder to analyze the properties of the object and create additional queries to select sub-objects from the object hierarchy. |
 | SetStoreProcedurePrefix | SetStoreProcedurePrefix(string prefix) | This will add the prefix to every mapped stored procedure. |
-|  | ShowComments() | This is used for debugging, And adds SQL comments to every generated query. |
+| ShowComments | ShowComments() | This is used for debugging, And adds SQL comments to every generated query. |
+
+Example:
+
+    Configuration.Initialize(config =>
+    {
+        config.PluralizeTableNames();
+        config.SetStoreProcedurePrefix("stp_");
+        config.ShowComments();
+        config.InjectValuesInQueies();
+        config.SelectFullGraph();
+
+        config.AddMap(new UserMap());
+        config.AddMap(new OrderMap());
+        config.AddMap(new VUserMap());
+    });
