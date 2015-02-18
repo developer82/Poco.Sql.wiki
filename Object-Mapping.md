@@ -58,7 +58,7 @@ The `PropertyMap` object allows the following configuration per property:
 
 | Name  | Method | Description |
 | ------------- | ------------- | ------------- |
-| HasColumnName | HasColumnName(string columnName) |  |
-| HasMaxLength | HasMaxLength(int maxLength) |  |
-| Ignore | Ignore() |  |
-| IsRequired | IsRequired() : IsRequired(bool required) |  |
+| HasColumnName | HasColumnName(string columnName) | Map the property to a specific column in the database. For example: Birthday property will map to column name USER_BIRTHDAY. |
+| HasMaxLength | HasMaxLength(int maxLength) | Set the max length of the field as it is defined in the database. |
+| Ignore | Ignore() | Ignore this property. It will not be included in any of the queries. |
+| IsRequired | IsRequired() : IsRequired(bool required) | Set the property as required property when inserting data. The value of the property cannot be null. |
