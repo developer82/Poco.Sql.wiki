@@ -52,3 +52,13 @@ You can change properties behavior by using the `Property` method followed by th
 
     this.Property(t => t.Name)
 
+The `Property` method returns a special object - `PropertyMap` which allows configuration of the different options of the object property.
+
+The `PropertyMap` object allows the following configuration per property:
+
+| Name  | Method | Description |
+| ------------- | ------------- | ------------- |
+| HasColumnName | HasColumnName(string columnName) |  |
+| HasMaxLength | HasMaxLength(int maxLength) |  |
+| Ignore | Ignore() |  |
+| IsRequired | IsRequired() : IsRequired(bool required) |  |
