@@ -10,10 +10,10 @@ After including the Extensions namespace you can access the `PocoSql()` method f
 
 The following are examples of generating all CRUD statements:
 
-    myObject.PocoSql().Select();
-    myObject.PocoSql().Insert();
-    myObject.PocoSql().Update();
-    myObject.PocoSql().Delete();
+    myObject.PocoSql().Select().ToString();
+    myObject.PocoSql().Insert().ToString();
+    myObject.PocoSql().Update().ToString();
+    myObject.PocoSql().Delete().ToString();
 
 For more information read about:
 
